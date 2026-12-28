@@ -1,0 +1,14 @@
+{
+ "challenge_module": "Claim",
+ "solution_module": "ClaimProof",
+ "theorem_names": [
+  "Papers.arxiv_2404_17250.card_largeLogDerivFinset_ge",
+  "Papers.arxiv_2404_17250.volume_largeLogDerivSet_ge"
+ ],
+ "definition_names": [],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ]
+}

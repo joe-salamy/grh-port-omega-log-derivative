@@ -1,0 +1,6 @@
+Vendored from google-deepmind/formal-papers-2024 at commit 386f845dce130a8604f86e8df99303918c544a9f
+(Apache License 2.0; see LICENSE-formal-papers-2024). Package arxiv/2404.17250; its modules
+were copied under ClaimProof/Papers/arxiv_2404_17250/ and their imports rewritten to the
+ClaimProof.* namespace. The package in turn depends on google-deepmind/formal-papers
+(PaperLib, commit 73c76b4ba5589d4214cc55baeacc7d3984d29c86) and TauCetiProject/TauCeti
+(commit d91980bdc255e6e50506be147ad9bcb88eb9fcc0), both Apache-2.0.
